@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Контакты NovaCore Consulting — офисы и обратная связь</title>
+    <meta
+      name="description"
+      content="Свяжитесь с NovaCore Consulting: адрес офиса в Москве, телефон, email и форма обратной связи."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Контакты NovaCore Consulting" />
+    <meta
+      property="og:description"
+      content="Адрес, телефон, email и форма связи с NovaCore."
+    />
+    <meta property="og:url" content="https://novacore.example.com/contacts" />
+    <meta property="og:image" content="https://novacore.example.com/og-contacts.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Контакты NovaCore" />
+    <meta
+      name="twitter:description"
+      content="Свяжитесь с NovaCore Consulting через форму или по телефону."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "NovaCore Consulting",
+        "url": "https://novacore.example.com/",
+        "logo": "https://novacore.example.com/assets/logo.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+7-495-123-45-67",
+          "contactType": "sales",
+          "availableLanguage": ["Russian", "English"]
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Петровская, 18",
+          "addressLocality": "Москва",
+          "postalCode": "115054",
+          "addressCountry": "RU"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://novacore.example.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Контакты",
+            "item": "https://novacore.example.com/contacts"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="page page--contacts">
+    <noscript>
+      <div class="page__no-script">
+        Для работы формы обратной связи и карты включите JavaScript.
+      </div>
+    </noscript>
+    <div data-partial="header"></div>
+    <main id="main-content" class="page__main">
+      <section class="contacts-hero page__section page__section--alt">
+        <div class="page__container" data-animate="reveal">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ol class="breadcrumbs__list">
+              <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+              <li class="breadcrumbs__item" aria-current="page">Контакты</li>
+            </ol>
+          </nav>
+          <h1 class="contacts-hero__title">Свяжитесь с NovaCore</h1>
+          <p class="contacts-hero__lead">
+            Мы обсудим задачу, проведём экспресс-диагностику и предложим первые шаги уже на старте диалога.
+          </p>
+        </div>
+      </section>
+
+      <section class="contacts-info page__section" aria-labelledby="contacts-info-title">
+        <div class="page__container contacts-info__inner">
+          <div class="contacts-info__details" data-animate="reveal">
+            <h2 class="contacts-info__title" id="contacts-info-title">Контактные данные</h2>
+            <ul class="contacts-info__list">
+              <li>
+                <span class="contacts-info__label">Адрес</span>
+                <address class="contacts-info__value">ул. Петровская, 18, Москва, 115054</address>
+              </li>
+              <li>
+                <span class="contacts-info__label">Телефон</span>
+                <a class="contacts-info__value" href="tel:+74951234567">+7 (495) 123-45-67</a>
+              </li>
+              <li>
+                <span class="contacts-info__label">Email</span>
+                <a class="contacts-info__value" href="mailto:info@novacore.ru">info@novacore.ru</a>
+              </li>
+              <li>
+                <span class="contacts-info__label">Часы работы</span>
+                <span class="contacts-info__value">Пн–Пт: 09:00–19:00</span>
+              </li>
+            </ul>
+          </div>
+          <div class="contacts-info__form" id="feedback" data-animate="reveal">
+            <h2 class="contacts-info__title">Форма обратной связи</h2>
+            <form class="feedback-form" data-feedback-form novalidate>
+              <div class="feedback-form__group">
+                <label class="feedback-form__label" for="feedback-name">Имя</label>
+                <input class="feedback-form__input" id="feedback-name" name="name" type="text" autocomplete="name" required />
+                <span class="feedback-form__error" data-field-error="name"></span>
+              </div>
+              <div class="feedback-form__group">
+                <label class="feedback-form__label" for="feedback-email">Email</label>
+                <input class="feedback-form__input" id="feedback-email" name="email" type="email" autocomplete="email" required />
+                <span class="feedback-form__error" data-field-error="email"></span>
+              </div>
+              <div class="feedback-form__group">
+                <label class="feedback-form__label" for="feedback-phone">Телефон</label>
+                <input class="feedback-form__input" id="feedback-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+                <span class="feedback-form__error" data-field-error="phone"></span>
+              </div>
+              <div class="feedback-form__group">
+                <label class="feedback-form__label" for="feedback-message">Сообщение</label>
+                <textarea class="feedback-form__textarea" id="feedback-message" name="message" rows="4" required></textarea>
+                <span class="feedback-form__error" data-field-error="message"></span>
+              </div>
+              <button class="button button--primary button--size-m feedback-form__submit" type="submit">Отправить сообщение</button>
+              <p class="feedback-form__success" role="status" aria-live="polite" hidden>Спасибо за обращение! Мы ответим в течение одного рабочего дня.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="contacts-map page__section page__section--alt" aria-labelledby="contacts-map-title">
+        <div class="page__container">
+          <h2 class="contacts-map__title" id="contacts-map-title">Как нас найти</h2>
+          <div class="contacts-map__wrapper" data-map>
+            <button class="contacts-map__placeholder" type="button" data-map-trigger aria-label="Загрузить карту">
+              <picture>
+                <source srcset="images/map-preview.webp" type="image/webp" />
+                <img src="images/map-preview.webp" width="640" height="360" alt="Предпросмотр карты офиса NovaCore" loading="lazy" />
+              </picture>
+              <span class="contacts-map__hint">Нажмите, чтобы загрузить карту</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div data-partial="footer"></div>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/page-contacts.js"></script>
+  </body>
+</html>

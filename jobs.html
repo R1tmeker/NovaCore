@@ -1,0 +1,291 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Вакансии NovaCore Consulting — присоединяйтесь к команде</title>
+    <meta
+      name="description"
+      content="Актуальные вакансии NovaCore Consulting: консалтинг, аналитика, продуктовое управление. Подайте заявку онлайн."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Вакансии NovaCore Consulting" />
+    <meta
+      property="og:description"
+      content="Открытые позиции NovaCore: консультанты, аналитики, продуктовые менеджеры."
+    />
+    <meta property="og:url" content="https://novacore.example.com/jobs" />
+    <meta property="og:image" content="https://novacore.example.com/og-jobs.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Вакансии NovaCore" />
+    <meta
+      name="twitter:description"
+      content="Присоединяйтесь к команде NovaCore Consulting."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "NovaCore Consulting",
+        "url": "https://novacore.example.com/",
+        "logo": "https://novacore.example.com/assets/logo.png"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://novacore.example.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Вакансии",
+            "item": "https://novacore.example.com/jobs"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "JobPosting",
+            "title": "Старший консалтант по цифровой трансформации",
+            "datePosted": "2025-08-15",
+            "employmentType": "FULL_TIME",
+            "hiringOrganization": {
+              "@type": "Organization",
+              "name": "NovaCore Consulting",
+              "sameAs": "https://novacore.example.com"
+            },
+            "jobLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Москва",
+                "addressCountry": "RU"
+              }
+            },
+            "description": "Ведение проектов цифровой трансформации: аудит, дизайн целевой модели, управление внедрением."
+          },
+          {
+            "@type": "JobPosting",
+            "title": "Руководитель продуктовой практики",
+            "datePosted": "2025-08-12",
+            "employmentType": "FULL_TIME",
+            "hiringOrganization": {
+              "@type": "Organization",
+              "name": "NovaCore Consulting"
+            },
+            "jobLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Санкт-Петербург",
+                "addressCountry": "RU"
+              }
+            },
+            "description": "Запуск программ продуктовой трансформации, развитие практики, управление командой."
+          },
+          {
+            "@type": "JobPosting",
+            "title": "Data Engineer",
+            "datePosted": "2025-08-10",
+            "employmentType": "REMOTE",
+            "hiringOrganization": {
+              "@type": "Organization",
+              "name": "NovaCore Consulting"
+            },
+            "jobLocationType": "TELECOMMUTE",
+            "applicantLocationRequirements": {
+              "@type": "Country",
+              "name": "RU"
+            },
+            "description": "Разработка дата-платформ и пайплайнов, внедрение стандарта данных."
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="page page--jobs">
+    <noscript>
+      <div class="page__no-script">
+        Для работы фильтров и формы отклика требуется JavaScript.
+      </div>
+    </noscript>
+    <div data-partial="header"></div>
+    <main id="main-content" class="page__main">
+      <section class="jobs-hero page__section page__section--alt">
+        <div class="page__container" data-animate="reveal">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ol class="breadcrumbs__list">
+              <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+              <li class="breadcrumbs__item" aria-current="page">Вакансии</li>
+            </ol>
+          </nav>
+          <h1 class="jobs-hero__title">Присоединяйтесь к NovaCore</h1>
+          <p class="jobs-hero__lead">
+            Мы ищем людей, которые увлечены созданием ценности через стратегию, данные и технологии. Выберите направление и подайте заявку.
+          </p>
+        </div>
+      </section>
+
+      <section class="jobs-filters page__section" aria-labelledby="jobs-filter-title">
+        <div class="page__container">
+          <h2 class="jobs-filters__title" id="jobs-filter-title">Фильтры вакансий</h2>
+          <form class="jobs-filters__form" data-jobs-filter>
+            <div class="jobs-filters__group">
+              <label class="jobs-filters__label" for="filter-department">Отдел</label>
+              <select class="jobs-filters__select" id="filter-department" name="department">
+                <option value="all">Все направления</option>
+                <option value="consulting">Консалтинг</option>
+                <option value="product">Продукт</option>
+                <option value="data">Data &amp; Analytics</option>
+              </select>
+            </div>
+            <div class="jobs-filters__group">
+              <label class="jobs-filters__label" for="filter-type">Тип занятости</label>
+              <select class="jobs-filters__select" id="filter-type" name="type">
+                <option value="all">Любая занятость</option>
+                <option value="full-time">Полная</option>
+                <option value="remote">Удалённая</option>
+              </select>
+            </div>
+            <div class="jobs-filters__group">
+              <label class="jobs-filters__label" for="filter-city">Город</label>
+              <select class="jobs-filters__select" id="filter-city" name="city">
+                <option value="all">Любой город</option>
+                <option value="moscow">Москва</option>
+                <option value="spb">Санкт-Петербург</option>
+                <option value="remote">Удалённо</option>
+              </select>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="jobs-list page__section page__section--alt" id="jobs-list">
+        <div class="page__container">
+          <div class="jobs-list__grid" data-jobs-list>
+            <article class="job-card card" data-job data-department="consulting" data-type="full-time" data-city="moscow" data-animate="reveal">
+              <header class="job-card__header">
+                <h2 class="job-card__title">Старший консалтант по цифровой трансформации</h2>
+                <p class="job-card__meta">Полная занятость • Москва • Продажи и операционная эффективность</p>
+              </header>
+              <p class="job-card__summary">
+                Руководство стратегическими проектами, оценка цифровой зрелости, разработка дорожных карт и управление внедрением.
+              </p>
+              <ul class="job-card__bullets">
+                <li>5+ лет в консалтинге или управлении проектами</li>
+                <li>Опыт работы с программами трансформации</li>
+                <li>Владение Agile/PMO практиками</li>
+              </ul>
+              <button class="button button--primary button--size-m job-card__action" type="button" data-job-modal-trigger data-job-title="Старший консалтант по цифровой трансформации">
+                Откликнуться
+              </button>
+            </article>
+            <article class="job-card card" data-job data-department="product" data-type="full-time" data-city="spb" data-animate="reveal">
+              <header class="job-card__header">
+                <h2 class="job-card__title">Руководитель продуктовой практики</h2>
+                <p class="job-card__meta">Полная занятость • Санкт-Петербург • Продуктовая трансформация</p>
+              </header>
+              <p class="job-card__summary">
+                Развитие продуктовой практики, управление портфелем инициатив, формирование команды продакт-менеджеров и дизайнеров.
+              </p>
+              <ul class="job-card__bullets">
+                <li>7+ лет управления продуктами</li>
+                <li>Опыт построения продуктовых команд</li>
+                <li>Навыки фасилитации и менторинга</li>
+              </ul>
+              <button class="button button--primary button--size-m job-card__action" type="button" data-job-modal-trigger data-job-title="Руководитель продуктовой практики">
+                Откликнуться
+              </button>
+            </article>
+            <article class="job-card card" data-job data-department="data" data-type="remote" data-city="remote" data-animate="reveal">
+              <header class="job-card__header">
+                <h2 class="job-card__title">Data Engineer</h2>
+                <p class="job-card__meta">Удалённо • Data &amp; Analytics</p>
+              </header>
+              <p class="job-card__summary">
+                Проектирование и разработка дата-платформ на базе облачных технологий, автоматизация пайплайнов и observability.
+              </p>
+              <ul class="job-card__bullets">
+                <li>Опыт работы с Python или Scala</li>
+                <li>Знание SQL и потоковых платформ</li>
+                <li>Практика DevOps и инфраструктуры как кода</li>
+              </ul>
+              <button class="button button--primary button--size-m job-card__action" type="button" data-job-modal-trigger data-job-title="Data Engineer">
+                Откликнуться
+              </button>
+            </article>
+          </div>
+          <p class="jobs-list__notice" data-animate="reveal">
+            Не нашли подходящую роль? Отправьте резюме на <a href="mailto:talent@novacore.ru">talent@novacore.ru</a> и мы свяжемся при появлении новой позиции.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="job-modal" data-job-modal hidden>
+      <div class="job-modal__backdrop" data-job-modal-close></div>
+      <div class="job-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="job-modal-title">
+        <button class="job-modal__close" type="button" aria-label="Закрыть" data-job-modal-close>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="#E8EEF6" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="job-modal__content">
+          <h2 class="job-modal__title" id="job-modal-title"></h2>
+          <form class="job-modal__form" data-job-form novalidate>
+            <div class="job-modal__field">
+              <label class="job-modal__label" for="job-name">Имя и фамилия</label>
+              <input class="job-modal__input" id="job-name" name="name" type="text" autocomplete="name" required />
+              <span class="job-modal__error" data-field-error="name"></span>
+            </div>
+            <div class="job-modal__field">
+              <label class="job-modal__label" for="job-email">Email</label>
+              <input class="job-modal__input" id="job-email" name="email" type="email" autocomplete="email" required />
+              <span class="job-modal__error" data-field-error="email"></span>
+            </div>
+            <div class="job-modal__field">
+              <label class="job-modal__label" for="job-phone">Телефон</label>
+              <input class="job-modal__input" id="job-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__" />
+              <span class="job-modal__error" data-field-error="phone"></span>
+            </div>
+            <div class="job-modal__field">
+              <label class="job-modal__label" for="job-cover">Сопроводительное письмо</label>
+              <textarea class="job-modal__textarea" id="job-cover" name="cover" rows="4" required></textarea>
+              <span class="job-modal__error" data-field-error="cover"></span>
+            </div>
+            <div class="job-modal__field">
+              <label class="job-modal__label" for="job-file">Резюме</label>
+              <input class="job-modal__input job-modal__input--file" id="job-file" name="file" type="file" accept=".pdf,.doc,.docx" required />
+              <span class="job-modal__hint">Файлы до 5 МБ. Загрузка не производится, проверяется только формат.</span>
+              <span class="job-modal__error" data-field-error="file"></span>
+            </div>
+            <button class="button button--primary button--size-m job-modal__submit" type="submit">Отправить отклик</button>
+            <p class="job-modal__success" role="status" aria-live="polite" hidden>Заявка успешно отправлена. Мы свяжемся в течение двух рабочих дней.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div data-partial="footer"></div>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/page-jobs.js"></script>
+  </body>
+</html>
